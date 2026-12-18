@@ -1,5 +1,3 @@
-# Guia de Uso
-
 ## Tela 1 — Meus jogos (início)
 
 - **Barra superior:** título "Meus jogos"
