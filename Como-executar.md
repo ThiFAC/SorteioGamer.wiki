@@ -1,5 +1,3 @@
-# Como Executar
-
 ## Requisitos
 
 | Item | Versão |
