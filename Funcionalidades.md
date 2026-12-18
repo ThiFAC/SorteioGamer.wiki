@@ -1,5 +1,3 @@
-# Funcionalidades
-
 ## 1. Cadastrar jogo
 
 O usuário informa nome, gênero, nota de 1 a 5 estrelas e escolhe uma capa na galeria.
